@@ -1,6 +1,6 @@
 {
   "name": "@managelm/openclaw-plugin",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Manage Linux & Windows servers from OpenClaw with natural language",
   "type": "module",
   "license": "Apache-2.0",

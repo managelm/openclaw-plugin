@@ -18,11 +18,11 @@
 
 ---
 
-The ManageLM plugin for OpenClaw gives the OpenClaw agent the same tools ManageLM gives Claude through MCP, except the search of scheduled tasks: run tasks, search your fleet, run scans, act on cloud VMs, and more, all through natural language.
+The ManageLM plugin for OpenClaw gives the OpenClaw agent the same tools ManageLM gives Claude through MCP, except those for scheduled tasks and the `manage_` tools (findings, certificates, monitors, backups, approving or renaming servers): run tasks, search your fleet, run scans, act on cloud VMs, and more, all through natural language.
 
 ## Features
 
-- **34 built-in tools** — modelled on the ManageLM MCP tools, with a `managelm_` prefix: tasks, scans, 13 fleet searches, hosting connectors and actions, task history and revert
+- **33 built-in tools** — modelled on the ManageLM MCP tools, with a `managelm_` prefix: tasks, scans, 13 fleet searches, hosting connectors and actions, task history and revert
 - **Interactive tasks** — when the agent needs input, OpenClaw asks you and answers the task
 - **Scans that wait** — security, inventory, access, certificate and activity scans return their result within 3 minutes, or status `running` after that
 - **Cross-infrastructure search** — agents, inventory, security issues, activity, SSH keys, sudo, certificates, monitors, backups, credentials, keystore, cloud resources
@@ -88,7 +88,7 @@ openclaw config set plugins.entries.managelm.config.portalUrl "https://portal.ex
 | `managelm_answer_task` / `managelm_follow_up_task` | Answer a task waiting for input / continue a conversation |
 | `managelm_get_task_status` / `managelm_get_task_history` / `managelm_get_task_changes` / `managelm_revert_task` | Task results, history, file changes and revert |
 
-Tasks wait up to 2 minutes; a longer one returns its task ID to check later. Scans wait up to 3 minutes; a longer one comes back with status `running`, and its result shows up in the matching `managelm_search_*` tool once it completes. Tasks and scans run on one server at a time. Approving agents, users, API keys and webhooks are managed in the portal.
+Tasks wait up to 2 minutes; a longer one returns its task ID to check later. Scans wait up to 3 minutes; a longer one comes back with status `running`, and its result shows up in the matching `managelm_search_*` tool once it completes. Tasks and scans run on one server at a time. Scheduled tasks, approving agents, users, API keys and webhooks are managed in the portal.
 
 ## Webhook events
 

@@ -64,4 +64,4 @@ A task that takes longer than 2 minutes returns `status: "running"` with its `ta
 4. Use the `managelm_run_*` scans for fresh data on one server
 5. Disruptive hosting actions and task reverts change production systems: confirm with the user first
 
-Tasks and scans run on one server at a time. Approving agents, users, API keys and webhooks are managed in the ManageLM portal.
+Tasks and scans run on one server at a time. Scheduled tasks, muting or fixing findings, certificates, creating or changing monitors and backups, approving agents, users, API keys and webhooks are managed in the ManageLM portal.
