@@ -14,7 +14,7 @@
       },
       "apiKey": {
         "type": "string",
-        "description": "API key from Portal > Settings > MCP & API"
+        "description": "API key from Portal > Settings > Apps & API"
       },
       "webhookSecret": {
         "type": "string",
@@ -32,7 +32,7 @@
       "label": "API Key",
       "placeholder": "mlm_ak_...",
       "sensitive": true,
-      "help": "Generate in Portal > Settings > MCP & API."
+      "help": "Generate in Portal > Settings > Apps & API."
     },
     "webhookSecret": {
       "label": "Webhook Secret",

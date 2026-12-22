@@ -38,7 +38,7 @@ openclaw plugins install managelm
 
 ### 2. Configure
 
-In the ManageLM portal, go to **Settings > MCP & API > API Keys** and create a key. It acts as you, limited to the authorizations you tick: add **Reports** for scans, **Hosting** for VM actions, **Credentials** / **Keystore** to search those.
+In the ManageLM portal, go to **Settings > Apps & API > API Keys** and create a key. It acts as you, limited to the authorizations you tick: add **Reports** for scans, **Hosting** for VM actions, **Credentials** / **Keystore** to search those.
 
 ```bash
 # Set your API key
@@ -96,7 +96,7 @@ The plugin registers `/managelm/webhook` on the OpenClaw gateway and logs each M
 
 Webhooks are created by an admin in the portal:
 
-1. Go to **Settings > MCP & API > Webhooks**, add a webhook to `https://<your-gateway>/managelm/webhook`, choose the event categories and set an **HMAC secret**
+1. Go to **Settings > Apps & API > Webhooks**, add a webhook to `https://<your-gateway>/managelm/webhook`, choose the event categories and set an **HMAC secret**
 2. Set the same secret in the plugin:
 
 ```bash
@@ -118,7 +118,7 @@ OpenClaw Agent ── REST API ──> ManageLM Portal ── WebSocket ──> 
 - **OpenClaw** with gateway running
 - **ManageLM account** — [sign up free](https://app.managelm.com/register) (up to 10 agents)
 - **ManageLM Agent** — on each managed server
-- **API Key** — created by any user in Portal > Settings > MCP & API
+- **API Key** — created by any user in Portal > Settings > Apps & API
 
 ## Other Integrations
 
